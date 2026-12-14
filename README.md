@@ -111,8 +111,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,php,kotlin,dart,react,nextjs,vue,tailwind,nodejs,nestjs,laravel,fastapi,flutter,postgres,mysql,sqlite,supabase,firebase,docker,git,figma,linux&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,php,kotlin,dart,react,nextjs,vue,tailwind,nodejs,nestjs,laravel,fastapi,flutter,postgres,mysql,sqlite,supabase,firebase,docker,git,figma,linux&perline=12&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cphp%2Ckotlin%2Cdart%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cnodejs%2Cnestjs%2Claravel%2Cfastapi%2Cflutter%2Cpostgres%2Cmysql%2Csqlite%2Csupabase%2Cfirebase%2Cdocker%2Cgit%2Cfigma%2Clinux&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cphp%2Ckotlin%2Cdart%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cnodejs%2Cnestjs%2Claravel%2Cfastapi%2Cflutter%2Cpostgres%2Cmysql%2Csqlite%2Csupabase%2Cfirebase%2Cdocker%2Cgit%2Cfigma%2Clinux&perline=12&theme=light" />
     <img src="https://skillicons.dev/icons?i=ts,js,py,php,kotlin,dart,react,nextjs,vue,tailwind,nodejs,nestjs,laravel,fastapi,flutter,postgres,mysql,sqlite,supabase,firebase,docker,git,figma,linux&perline=12&theme=dark" alt="Technical Stack" />
   </picture>
 </div>
