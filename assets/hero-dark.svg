@@ -1,0 +1,169 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg_dark" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070B"/>
+      <stop offset="52%" stop-color="#0A0F18"/>
+      <stop offset="100%" stop-color="#06080E"/>
+    </linearGradient>
+
+    <radialGradient id="glowL_dark" cx="16%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E6B85C" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#E6B85C" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#05070B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowR_dark" cx="88%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#F3CE7A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#06080E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad_dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBE6AE"/>
+      <stop offset="40%" stop-color="#E6B85C"/>
+      <stop offset="62%" stop-color="#FFF7DE">
+        <animate attributeName="offset" values="0.15;0.88;0.15" dur="5.6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#BD8224"/>
+    </linearGradient>
+
+    <linearGradient id="logoGrad_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE6AC"/>
+      <stop offset="50%" stop-color="#E6B85C"/>
+      <stop offset="100%" stop-color="#B4761B"/>
+    </linearGradient>
+
+    <linearGradient id="rail_dark" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6B85C" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#E6B85C" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#FFF2C9" stop-opacity="0.92"/>
+      <stop offset="80%" stop-color="#E6B85C" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#E6B85C" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulse_dark" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6B85C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF2C9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E6B85C" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid_dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6B85C" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="clip_dark">
+      <rect x="0.5" y="0.5" width="1199" height="339" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip_dark)">
+    <rect width="1200" height="340" fill="url(#bg_dark)"/>
+    <rect width="1200" height="340" fill="url(#grid_dark)"/>
+    <rect width="1200" height="340" fill="url(#glowL_dark)"/>
+    <rect width="1200" height="340" fill="url(#glowR_dark)"/>
+
+    <!-- Top & bottom architectural light rails -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#rail_dark)"/>
+    <rect x="0" y="338" width="1200" height="1.8" fill="url(#rail_dark)" opacity="0.55"/>
+    <rect x="-240" y="0" width="240" height="2.8" fill="url(#pulse_dark)">
+      <animate attributeName="x" from="-240" to="1240" dur="4.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1240" y="337.5" width="200" height="2.2" fill="url(#pulse_dark)" opacity="0.7">
+      <animate attributeName="x" from="1240" to="-220" dur="6.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Corner blueprint calibration ticks -->
+    <g stroke="#E6B85C" stroke-opacity="0.70" stroke-width="1.6" fill="none">
+      <path d="M 20 36 L 20 20 L 36 20"/>
+      <path d="M 1164 20 L 1180 20 L 1180 36"/>
+      <path d="M 20 304 L 20 320 L 36 320"/>
+      <path d="M 1164 320 L 1180 320 L 1180 304"/>
+    </g>
+
+    <!-- Watermark geometric monogram -->
+    <g transform="translate(945, 30) scale(0.56)" opacity="0.045">
+      <polygon fill="#E6B85C" points="412.6638 313.8654 393.0877 400.1306 313.1912 493.6521 0 493.6521 21.4555 405.6903 39.0217 333.7025 141.6787 333.7025 124.1124 405.6903 276.8579 405.6903 294.4243 333.7025 215.885 333.7025 336.3171 192.7286 412.6638 313.8654"/>
+      <polygon fill="#E6B85C" points="70.3116 181.3871 89.5527 95.0465 169.0855 1.2156 482.2744 0 461.1605 88.0445 443.8739 160.0999 341.2177 160.4984 358.5043 88.4429 205.76 89.0358 188.4732 161.0913 267.0119 160.7864 147.1279 302.2267 70.3116 181.3871"/>
+    </g>
+
+    <!-- Left Orbital S3DAWY Emblem -->
+    <g transform="translate(66, 76)">
+      <circle cx="94" cy="94" r="91" fill="none" stroke="#E6B85C" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="5 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 94 94" to="360 94 94" dur="28s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="94" cy="94" r="82" fill="#0B1019" fill-opacity="0.92" stroke="#E6B85C" stroke-opacity="0.48" stroke-width="1.4"/>
+      <circle cx="94" cy="94" r="73" fill="none" stroke="#E6B85C" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="14 8">
+        <animateTransform attributeName="transform" type="rotate" from="360 94 94" to="0 94 94" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Orbiting telemetry dot -->
+      <g>
+        <circle cx="94" cy="3" r="3.4" fill="#F7DF9C"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 94 94" to="360 94 94" dur="12s" repeatCount="indefinite"/>
+      </g>
+      <!-- Official S3DAWY Monogram -->
+      <g transform="translate(42, 41) scale(0.215)">
+        <polygon fill="url(#logoGrad_dark)" points="412.6638 313.8654 393.0877 400.1306 313.1912 493.6521 0 493.6521 21.4555 405.6903 39.0217 333.7025 141.6787 333.7025 124.1124 405.6903 276.8579 405.6903 294.4243 333.7025 215.885 333.7025 336.3171 192.7286 412.6638 313.8654">
+          <animate attributeName="opacity" values="0.90;1;0.90" dur="4s" repeatCount="indefinite"/>
+        </polygon>
+        <polygon fill="url(#logoGrad_dark)" points="70.3116 181.3871 89.5527 95.0465 169.0855 1.2156 482.2744 0 461.1605 88.0445 443.8739 160.0999 341.2177 160.4984 358.5043 88.4429 205.76 89.0358 188.4732 161.0913 267.0119 160.7864 147.1279 302.2267 70.3116 181.3871">
+          <animate attributeName="opacity" values="1;0.88;1" dur="4s" repeatCount="indefinite"/>
+        </polygon>
+      </g>
+    </g>
+
+    <!-- Vertical architectural hairline -->
+    <line x1="292" y1="56" x2="292" y2="284" stroke="#E6B85C" stroke-opacity="0.25" stroke-width="1"/>
+
+    <!-- Top status & handle row -->
+    <g transform="translate(332, 52)">
+      <rect x="0" y="0" width="424" height="30" rx="15" fill="#E6B85C" fill-opacity="0.10" stroke="#E6B85C" stroke-opacity="0.42" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.2" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="33" y="19.5" fill="#F3CE7A" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.45">
+        OPEN TO ENGINEERING ROLES · CAIRO / GIZA, EGYPT
+      </text>
+
+      <!-- Handle chip -->
+      <rect x="438" y="0" width="114" height="30" rx="15" fill="#0F1522" stroke="#E6B85C" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="495" y="19.5" text-anchor="middle" fill="#E6B85C" font-family="Consolas, ui-monospace, monospace" font-size="12.5" font-weight="700">
+        @s3dawiy
+      </text>
+    </g>
+
+    <!-- Hero Display Name -->
+    <text x="332" y="150" fill="url(#titleGrad_dark)" font-family="Segoe UI, Outfit, Inter, system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" letter-spacing="1.8">
+      ZIAD SADAWY
+    </text>
+
+    <!-- Subtitle -->
+    <text x="332" y="188" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" letter-spacing="0.3">
+      Full-Stack Software Engineer
+      <tspan fill="#E6B85C">  ·  </tspan>
+      Python &amp; AI Systems
+      <tspan fill="#E6B85C">  ·  </tspan>
+      Mobile &amp; Desktop
+    </text>
+
+    <!-- 3 High-Impact Metric Pills -->
+    <g transform="translate(332, 214)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif">
+      <rect x="0" y="0" width="214" height="36" rx="10" fill="#0F1522" stroke="#E6B85C" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="18" y="23" fill="#E6B85C" font-size="13.5" font-weight="800">15+</text>
+      <text x="52" y="23" fill="#F1F5F9" font-size="12.8" font-weight="600">Shipped Systems</text>
+
+      <rect x="228" y="0" width="244" height="36" rx="10" fill="#0F1522" stroke="#E6B85C" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="246" y="23" fill="#E6B85C" font-size="12.5" font-weight="800">EG · KSA · UAE</text>
+      <text x="352" y="23" fill="#F1F5F9" font-size="12.8" font-weight="600">Client Delivery</text>
+
+      <rect x="486" y="0" width="248" height="36" rx="10" fill="#0F1522" stroke="#E6B85C" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="504" y="23" fill="#E6B85C" font-size="13" font-weight="800">&#9733;</text>
+      <text x="524" y="23" fill="#F1F5F9" font-size="12.8" font-weight="600">MCIT DEPI Excellence Star</text>
+    </g>
+
+    <!-- Terminal tagline with non-overlapping blinking cursor -->
+    <text x="332" y="286" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+      <tspan fill="#E6B85C" font-weight="700">&gt;_</tspan> Multi-tenant SaaS · Explainable ML · Signed desktop suites · Bilingual RTL/LTR systems <tspan fill="#E6B85C" font-weight="700">&#9611;<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan>
+    </text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="18" fill="none" stroke="#E6B85C" stroke-opacity="0.28" stroke-width="1.3"/>
+</svg>
