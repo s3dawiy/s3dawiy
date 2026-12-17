@@ -1,171 +1,139 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" alt="Ziad Sadawy (@s3dawiy) — Full-Stack Software Engineer & AI Systems" width="100%" />
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg" />
+    <img src="./profile/cards/header-dark.svg" alt="S3DAWY — Full-Stack Software Engineer · Python &amp; AI Systems · Mobile &amp; Desktop" width="100%" />
   </picture>
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg" />
+    <img src="./profile/cards/about-dark.svg" alt="About Ziad Sadawy as git log" width="100%" />
+  </picture>
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg" />
+    <img src="./profile/cards/stack-dark.svg" alt="Technical Stack — 16 Core Technologies" width="100%" />
+  </picture>
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg" />
+    <img src="./profile/cards/stats-dark.svg" alt="GitHub Activity Stats" width="49%" />
+  </picture>
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg" />
+    <img src="./profile/cards/languages-dark.svg" alt="Programming Languages Breakdown" width="49%" />
+  </picture>
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg" />
+    <img src="./profile/cards/streak-dark.svg" alt="52-Week Contribution Calendar &amp; Streak" width="100%" />
+  </picture>
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-heading-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-heading-light.svg" />
+    <img src="./profile/cards/projects-heading-dark.svg" alt="Featured Projects" width="100%" />
+  </picture>
+
+<a href="https://github.com/s3dawiy/2z-vip-platform" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg" />
+    <img src="./profile/cards/project-1-dark.svg" alt="2z-vip-platform: Cross-platform desktop suite (Win/macOS/Linux) with Ed25519 signed updates &amp; Supabase RLS." width="49%" />
+  </picture>
+</a>
+<a href="https://github.com/s3dawiy/taqdeer" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg" />
+    <img src="./profile/cards/project-2-dark.svg" alt="taqdeer: Geospatial real estate valuation ML (R²=0.98, SHAP) &amp; Egyptian Property Tax engine." width="49%" />
+  </picture>
+</a>
+<a href="https://github.com/s3dawiy/memar-ai" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg" />
+    <img src="./profile/cards/project-3-dark.svg" alt="memar-ai: Multi-tenant engineering supervision SaaS with PostgreSQL 15 RLS, Gemini AI &amp; 112 tests." width="49%" />
+  </picture>
+</a>
+<a href="https://github.com/s3dawiy/offgrid-ai" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg" />
+    <img src="./profile/cards/project-4-dark.svg" alt="offgrid-ai: 100% offline Android AI photo &amp; video segmentation running quantized YOLOv8-seg on NNAPI." width="49%" />
+  </picture>
+</a>
+
+<a href="https://s3dawy.vercel.app" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg" />
+    <img src="./profile/cards/link-1-dark.svg" alt="Portfolio — s3dawy.vercel.app" width="23%" />
+  </picture>
+</a>
+<a href="https://linkedin.com/in/s3dawy" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-2-light.svg" />
+    <img src="./profile/cards/link-2-dark.svg" alt="LinkedIn — in/s3dawy" width="23%" />
+  </picture>
+</a>
+<a href="https://www.instagram.com/s3dawy.store" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg" />
+    <img src="./profile/cards/link-3-dark.svg" alt="Instagram — @s3dawy.store" width="23%" />
+  </picture>
+</a>
+<a href="mailto:ziad46333@gmail.com" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-4-light.svg" />
+    <img src="./profile/cards/link-4-dark.svg" alt="Email — ziad46333@gmail.com" width="23%" />
+  </picture>
+</a>
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg" />
+    <img src="./profile/cards/footer-dark.svg" alt="git push origin main — Everything up-to-date" width="100%" />
+  </picture>
+
 </div>
+
+<details>
+<summary><strong>Explore Full Portfolio Index (Live Production Platforms &amp; 10 Open-Source Code Samples)</strong></summary>
 
 <br/>
 
-<div align="center">
-  <a href="https://s3dawy.vercel.app" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-E6B85C?style=for-the-badge&logo=vercel&logoColor=090D15" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portfolio-9A6814?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/Portfolio-E6B85C?style=for-the-badge&logo=vercel&logoColor=090D15" alt="Portfolio" />
-    </picture>
-  </a>
-  <a href="https://linkedin.com/in/s3dawy" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=E6B85C" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=E6B85C" />
-      <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=E6B85C" alt="LinkedIn" />
-    </picture>
-  </a>
-  <a href="https://2z-vip.vercel.app" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/2Z_VIP-1E293B?style=for-the-badge&logo=vercel&logoColor=E6B85C" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/2Z_VIP-0F172A?style=for-the-badge&logo=vercel&logoColor=E6B85C" />
-      <img src="https://img.shields.io/badge/2Z_VIP-1E293B?style=for-the-badge&logo=vercel&logoColor=E6B85C" alt="2Z VIP" />
-    </picture>
-  </a>
-  <a href="https://write-cv.vercel.app" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Write_CV-1E293B?style=for-the-badge&logo=react&logoColor=E6B85C" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Write_CV-0F172A?style=for-the-badge&logo=react&logoColor=E6B85C" />
-      <img src="https://img.shields.io/badge/Write_CV-1E293B?style=for-the-badge&logo=react&logoColor=E6B85C" alt="Write CV" />
-    </picture>
-  </a>
-  <a href="mailto:ziad46333@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=E6B85C" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=E6B85C" />
-      <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=E6B85C" alt="Email" />
-    </picture>
-  </a>
-</div>
+| Live Platform / Showcase | Live URL | Architecture &amp; Stack |
+| :--- | :---: | :--- |
+| [**`2z-vip-platform`**](https://github.com/s3dawiy/2z-vip-platform) | [2z-vip.vercel.app](https://2z-vip.vercel.app) | Cross-platform desktop suite (Win/macOS/Linux), Ed25519 signed updates &amp; Supabase RLS licensing. |
+| [**`taqdeer`**](https://github.com/s3dawiy/taqdeer) | *Showcase* | Geospatial Real Estate Valuation ML (`R²=0.98`, SHAP) &amp; Egyptian Property Tax Law 196/2008 Engine. |
+| [**`tajeer-station`**](https://github.com/s3dawiy/tajeer-station) | [tajeerstation.com](https://tajeerstation.com) | Saudi multi-portal vehicle rental ecosystem (3 synced React 19 + TS portals, Maps, FCM). |
+| [**`write-cv`**](https://github.com/s3dawiy/write-cv) | [write-cv.vercel.app](https://write-cv.vercel.app) | Live bilingual RTL/LTR AI-assisted ATS resume builder (React 19 + Gemini AI + PDF). |
+| [**`s3dawy-portfolio`**](https://github.com/s3dawiy/s3dawy-portfolio) | [s3dawy.vercel.app](https://s3dawy.vercel.app) | Chiaroscuro interactive developer portfolio (React 19, GSAP, Three.js, Lenis, D3). |
+| [**`lemarche-shop`**](https://github.com/s3dawiy/lemarche-shop) | [lemarche-shop.com](https://lemarche-shop.com) | Live multi-currency Arabic RTL e-commerce store (Laravel, Botble CMS, Vue 2, Paymob, S3). |
+| **Njzaabi Law Firm (UAE)** | [njzaabi.com](https://njzaabi.com) | Live UAE bilingual legal consultation &amp; booking portal (PHP 8 OOP, MySQL PDO, FPDF). |
+| **S3dawy Digital Store** | [s3dawy-store.vercel.app](https://s3dawy-store.vercel.app) | Zero-leak Node.js / Express 5 API-proxied RTL storefront hardened with Helmet. |
 
-<br/>
+| Open-Source Code Sample | Stack | Focus |
+| :--- | :--- | :--- |
+| [**`memar-ai`**](https://github.com/s3dawiy/memar-ai) | `NestJS 10` `Next.js 15` `PostgreSQL RLS` | Multi-tenant engineering supervision SaaS + Gemini AI + 112 tests. |
+| [**`black-white-odoo-pos`**](https://github.com/s3dawiy/black-white-odoo-pos) | `Next.js 16` `Python` `Odoo JSON-RPC` | Table QR restaurant self-ordering app + custom Odoo POS addon. |
+| [**`kind-step`**](https://github.com/s3dawiy/kind-step) | `Laravel 12` `Stripe Cashier` `MySQL` | Pediatric ADHD &amp; OCD therapy &amp; cognitive gaming SaaS (32 Controllers). |
+| [**`share-hope`**](https://github.com/s3dawiy/share-hope) | `Laravel 12` `Reverb WebSockets` `Paymob` | Real-time charity fundraising &amp; QR verification receipts. |
+| [**`salla-storefronts`**](https://github.com/s3dawiy/salla-storefronts) | `Next.js 16` `React 19` `Tailwind v4` | Monorepo of bespoke Arabic RTL Saudi commerce storefronts. |
+| [**`east-tek-pos`**](https://github.com/s3dawiy/east-tek-pos) | `Laravel 8` `Vue 2` `MySQL` | Multi-branch POS, inventory &amp; barcode reporting (52 Controllers). |
+| [**`offgrid-ai`**](https://github.com/s3dawiy/offgrid-ai) | `Kotlin` `Jetpack Compose` `ONNX` | 100% offline Android YOLOv8-seg AI image &amp; video editor. |
+| [**`smart-voice-recorder`**](https://github.com/s3dawiy/smart-voice-recorder) | `Kotlin` `LAME MP3` `WorkManager` | Crash-safe Android background voice recorder with atomic recovery. |
+| [**`fund-tracker`**](https://github.com/s3dawiy/fund-tracker) | `React 19` `TypeScript` `SheetJS` | Strict TypeScript fund tracking &amp; deterministic `.xlsx` exports. |
+| [**`donate-track-qr`**](https://github.com/s3dawiy/donate-track-qr) | `PHP 8` `MySQL PDO` `Endroid QR` | Dynamic QR generation &amp; camera-scanning RTL web system. |
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card1-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card1-light.svg" />
-    <img src="./assets/card1-dark.svg" alt="Full-Stack and Multi-Tenant SaaS" width="380" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card2-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card2-light.svg" />
-    <img src="./assets/card2-dark.svg" alt="Python, Explainable AI and Security" width="380" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card3-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card3-light.svg" />
-    <img src="./assets/card3-dark.svg" alt="Offline Mobile, Desktop and Smart TV" width="380" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card4-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card4-light.svg" />
-    <img src="./assets/card4-dark.svg" alt="Leadership and Academic Credentials" width="380" />
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" alt="divider" width="100%" />
-  </picture>
-</div>
-
-### Flagship Platforms & Architecture Showcases *(Protected Commercial IP)*
-
-> *Commercial & client source code is archived privately; public showcases document verified architecture, Mermaid diagrams & live deployments.*
-
-| Platform | Architecture & Live Highlights |
-| :--- | :--- |
-| [**`taqdeer`**](https://github.com/s3dawiy/taqdeer)<br/>*Architecture Showcase* | Geospatial Real Estate Valuation & Law 196/2008 Tax Engine — **Python FastAPI**, GBDT ML (`R²=0.98`) + **SHAP**, Dual React/TS portals, TOTP 2FA & SHA-256 audit chain. |
-| **2Z VIP Platform**<br/>[2z-vip.vercel.app](https://2z-vip.vercel.app) | Cross-platform desktop suite (`Win .exe` · `macOS .dmg` · `Linux .AppImage`), **Ed25519** signed updates, **PBKDF2/Fernet** vault & **Vercel + Supabase RLS** cloud licensing. |
-| [**`write-cv`**](https://github.com/s3dawiy/write-cv)<br/>[write-cv.vercel.app](https://write-cv.vercel.app) | Live bilingual (RTL/LTR) AI-assisted ATS resume builder with **React 19**, `@dnd-kit`, **Google Gemini AI** optimizer & deterministic A4 PDF export. |
-| **Tajeer Station**<br/>[tajeerstation.com](https://tajeerstation.com) | Saudi unified vehicle rental ecosystem — 3 synchronized **React 19 + TypeScript** portals, interactive Maps, FCM push alerts & Unified Figma Design System. |
-| [**`s3dawy-portfolio`**](https://github.com/s3dawiy/s3dawy-portfolio)<br/>[s3dawy.vercel.app](https://s3dawy.vercel.app) | Chiaroscuro interactive developer portfolio built with **React 19, GSAP, Three.js, Lenis, D3 & Web Audio**. |
-| **Le Marché Shop**<br/>[lemarche-shop.com](https://lemarche-shop.com) | Live multi-currency Arabic RTL e-commerce store — **Laravel, Botble CMS, Vue 2, MySQL, Paymob & AWS S3**. |
-| **Njzaabi Law Firm**<br/>[njzaabi.com](https://njzaabi.com) | Live UAE bilingual legal consultation & booking portal — **PHP 8 OOP, MySQL PDO, Barba.js & FPDF**. |
-| **S3dawy Digital Store**<br/>[s3dawy-store.vercel.app](https://s3dawy-store.vercel.app) | Zero-leak **Node.js / Express 5** API-proxied RTL storefront hardened with Helmet & rate limiting. |
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" alt="divider" width="100%" />
-  </picture>
-</div>
-
-### Open-Source Code Samples *(Full Clean Source)*
-
-| Repository | Stack & Engineering Focus |
-| :--- | :--- |
-| [**`offgrid-ai`**](https://github.com/s3dawiy/offgrid-ai) | **`Kotlin` · `Jetpack Compose` · `ONNX`** — 100% offline Android image/video AI segmentation executing quantized YOLOv8-seg locally on NNAPI/GPU. |
-| [**`smart-voice-recorder`**](https://github.com/s3dawiy/smart-voice-recorder) | **`Kotlin` · `LAME MP3` · `WorkManager`** — Crash-safe Android background voice recorder with atomic `.mp3.part` recovery & cloud mirroring. |
-| [**`fund-tracker`**](https://github.com/s3dawiy/fund-tracker) | **`React 19` · `TypeScript` · `SheetJS`** — Strict TypeScript charitable fund tracking & deterministic `.xlsx` financial spreadsheet reporting. |
-
-> *Staged next for publication: `Memar AI` · `Black White Odoo POS` · `Kind Step` · `Share Hope` · `Salla Storefronts` · `East-Tek POS` · `DonateTrack QR`.*
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" alt="divider" width="100%" />
-  </picture>
-</div>
-
-### Core Technical Stack
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cphp%2Ckotlin%2Cdart%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cnodejs%2Cnestjs%2Claravel%2Cfastapi%2Cflutter%2Cpostgres%2Cmysql%2Csqlite%2Csupabase%2Cfirebase%2Cdocker%2Cgit%2Cfigma%2Clinux&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cphp%2Ckotlin%2Cdart%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cnodejs%2Cnestjs%2Claravel%2Cfastapi%2Cflutter%2Cpostgres%2Cmysql%2Csqlite%2Csupabase%2Cfirebase%2Cdocker%2Cgit%2Cfigma%2Clinux&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,js,py,php,kotlin,dart,react,nextjs,vue,tailwind,nodejs,nestjs,laravel,fastapi,flutter,postgres,mysql,sqlite,supabase,firebase,docker,git,figma,linux&perline=8&theme=dark" alt="Technical Stack" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" alt="divider" width="100%" />
-  </picture>
-</div>
-
-### Contribution Activity & Language Distribution
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s3dawiy/s3dawiy/output/github-snake-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s3dawiy/s3dawiy/output/github-snake.svg?v=2" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/s3dawiy/s3dawiy/output/github-snake-dark.svg?v=2" width="100%" />
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=s3dawiy&layout=compact&hide_border=false&bg_color=07090D&title_color=E6B85C&text_color=E2E8F0&border_color=2B2416&langs_count=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=s3dawiy&layout=compact&hide_border=false&bg_color=FAF7EF&title_color=9A6814&text_color=0F172A&border_color=D6BE88&langs_count=8" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s3dawiy&layout=compact&hide_border=false&bg_color=07090D&title_color=E6B85C&text_color=E2E8F0&border_color=2B2416&langs_count=8" alt="Top Languages" />
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img src="./assets/footer-dark.svg" alt="Ziad Sadawy Footer" width="100%" />
-  </picture>
-</div>
+</details>
