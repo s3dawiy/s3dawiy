@@ -859,7 +859,7 @@ async function renderStreak(config, data, mode) {
 // 7A. PROJECTS HEADING CARD (1280x66)
 async function renderProjectsHeading(config, mode) {
   const p = config.colors[mode];
-  const txt = `projects featured repositories · ${config.projects.length} pinned`;
+  const txt = `projects live production platforms · ${config.projects.length} featured`;
   const fontCss = await buildFontFaceCss(txt);
   const squares = Array.from({ length: 6 }, (_, i) => {
     const delay = (i * 0.15).toFixed(2);
@@ -878,7 +878,7 @@ async function renderProjectsHeading(config, mode) {
   const body = `
     <rect x="44" y="27" width="11" height="11" rx="2.5" fill="${p.squares[3]}"/>
     <text x="64" y="38" font-size="15" font-weight="700" class="t-main">projects</text>
-    <text x="150" y="38" font-size="13.5" font-weight="400" class="t-sec">featured repositories · ${config.projects.length} pinned</text>
+    <text x="150" y="38" font-size="13.5" font-weight="400" class="t-sec">live production platforms · ${config.projects.length} featured</text>
     ${squares}
   `;
 

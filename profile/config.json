@@ -50,36 +50,36 @@
   ],
   "projects": [
     {
-      "name": "2z-vip-platform",
-      "url": "https://github.com/s3dawiy/2z-vip-platform",
-      "description": "Cross-platform desktop suite (Win/macOS/Linux) with Ed25519 signed updates & Supabase RLS.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["Ed25519", "Supabase RLS", "Desktop"]
+      "name": "s3dawy-store",
+      "url": "https://s3dawy-store.vercel.app",
+      "description": "Zero-leak Node.js & Express 5 API-proxied RTL digital services storefront hardened with Helmet.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["Express 5", "Vercel", "Live Store"]
     },
     {
-      "name": "taqdeer",
-      "url": "https://github.com/s3dawiy/taqdeer",
-      "description": "Geospatial real estate valuation ML (R²=0.98, SHAP) & Egyptian Property Tax engine.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["FastAPI", "SHAP ML", "React"]
-    },
-    {
-      "name": "memar-ai",
-      "url": "https://github.com/s3dawiy/memar-ai",
-      "description": "Multi-tenant engineering supervision SaaS with PostgreSQL 15 RLS, Gemini AI & 112 tests.",
+      "name": "tajeer-station",
+      "url": "https://tajeerstation.com",
+      "description": "Saudi multi-portal vehicle rental ecosystem: 3 synced React 19 + TS portals, Maps & FCM.",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "tags": ["NestJS", "Next.js 15", "Postgres RLS"]
+      "tags": ["React 19", "Maps", "KSA Live"]
     },
     {
-      "name": "offgrid-ai",
-      "url": "https://github.com/s3dawiy/offgrid-ai",
-      "description": "100% offline Android AI photo & video segmentation running quantized YOLOv8-seg on NNAPI.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "tags": ["Compose", "ONNX", "Edge AI"]
+      "name": "njzaabi-law-firm",
+      "url": "https://njzaabi.com",
+      "description": "UAE bilingual Arabic/English legal consultation & booking portal with PDO & FPDF reports.",
+      "language": "PHP",
+      "languageColor": "#777BB4",
+      "tags": ["PHP 8 OOP", "MySQL", "UAE Live"]
+    },
+    {
+      "name": "lemarche-shop",
+      "url": "https://lemarche-shop.com",
+      "description": "Multi-currency Arabic RTL e-commerce platform built with Laravel, Vue 2, Paymob & AWS S3.",
+      "language": "PHP",
+      "languageColor": "#777BB4",
+      "tags": ["Laravel", "Paymob", "Live Store"]
     }
   ],
   "links": [

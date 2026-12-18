@@ -41,32 +41,32 @@
     <img src="./profile/cards/projects-heading-dark.svg" alt="Featured Projects" width="100%" />
   </picture>
 
-<a href="https://github.com/s3dawiy/2z-vip-platform" target="_blank">
+<a href="https://s3dawy-store.vercel.app" target="_blank">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg" />
-    <img src="./profile/cards/project-1-dark.svg" alt="2z-vip-platform: Cross-platform desktop suite (Win/macOS/Linux) with Ed25519 signed updates &amp; Supabase RLS." width="49%" />
+    <img src="./profile/cards/project-1-dark.svg" alt="s3dawy-store: Zero-leak Node.js &amp; Express 5 API-proxied RTL digital services storefront hardened with Helmet." width="49%" />
   </picture>
 </a>
-<a href="https://github.com/s3dawiy/taqdeer" target="_blank">
+<a href="https://tajeerstation.com" target="_blank">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg" />
-    <img src="./profile/cards/project-2-dark.svg" alt="taqdeer: Geospatial real estate valuation ML (R²=0.98, SHAP) &amp; Egyptian Property Tax engine." width="49%" />
+    <img src="./profile/cards/project-2-dark.svg" alt="tajeer-station: Saudi multi-portal vehicle rental ecosystem: 3 synced React 19 + TS portals, Maps &amp; FCM." width="49%" />
   </picture>
 </a>
-<a href="https://github.com/s3dawiy/memar-ai" target="_blank">
+<a href="https://njzaabi.com" target="_blank">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg" />
-    <img src="./profile/cards/project-3-dark.svg" alt="memar-ai: Multi-tenant engineering supervision SaaS with PostgreSQL 15 RLS, Gemini AI &amp; 112 tests." width="49%" />
+    <img src="./profile/cards/project-3-dark.svg" alt="njzaabi-law-firm: UAE bilingual Arabic/English legal consultation &amp; booking portal with PDO &amp; FPDF reports." width="49%" />
   </picture>
 </a>
-<a href="https://github.com/s3dawiy/offgrid-ai" target="_blank">
+<a href="https://lemarche-shop.com" target="_blank">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg" />
-    <img src="./profile/cards/project-4-dark.svg" alt="offgrid-ai: 100% offline Android AI photo &amp; video segmentation running quantized YOLOv8-seg on NNAPI." width="49%" />
+    <img src="./profile/cards/project-4-dark.svg" alt="lemarche-shop: Multi-currency Arabic RTL e-commerce platform built with Laravel, Vue 2, Paymob &amp; AWS S3." width="49%" />
   </picture>
 </a>
 
