@@ -108,7 +108,7 @@
 </div>
 
 <details>
-<summary><strong>Explore Full Portfolio Index (Live Production Platforms &amp; 10 Open-Source Code Samples)</strong></summary>
+<summary><strong>Explore Full Portfolio Index (Live Production Platforms &amp; 9 Open-Source Code Samples)</strong></summary>
 
 <br/>
 
@@ -125,7 +125,6 @@
 
 | Open-Source Code Sample | Stack | Focus |
 | :--- | :--- | :--- |
-| [**`memar-ai`**](https://github.com/s3dawiy/memar-ai) | `NestJS 10` `Next.js 15` `PostgreSQL RLS` | Multi-tenant engineering supervision SaaS + Gemini AI + 112 tests. |
 | [**`black-white-odoo-pos`**](https://github.com/s3dawiy/black-white-odoo-pos) | `Next.js 16` `Python` `Odoo JSON-RPC` | Table QR restaurant self-ordering app + custom Odoo POS addon. |
 | [**`kind-step`**](https://github.com/s3dawiy/kind-step) | `Laravel 12` `Stripe Cashier` `MySQL` | Pediatric ADHD &amp; OCD therapy &amp; cognitive gaming SaaS (32 Controllers). |
 | [**`share-hope`**](https://github.com/s3dawiy/share-hope) | `Laravel 12` `Reverb WebSockets` `Paymob` | Real-time charity fundraising &amp; QR verification receipts. |
